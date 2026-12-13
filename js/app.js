@@ -1,5 +1,5 @@
 (() => {
-  const DATA_URLS = ["/data/news.json", "/public/data/news.json"];
+  const DATA_URLS = ["/data/news.json"];
   const INITIAL_FEED_COUNT = 24;
   const LOAD_STEP = 24;
 

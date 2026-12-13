@@ -14,7 +14,7 @@ Chạy `python scripts/fetch_news.py`
 (Quét RSS/JSON chính thức từ NHK, Yahoo! Japan, TBS NEWS DIG, FNN, Asahi...)
    │
    ▼
-Xuất 60–100 bài mới nhất kèm ảnh HD -> `public/data/news.json`
+Xuất 60–100 bài mới nhất kèm ảnh HD -> `data/news.json`
    │
    ▼
 Tự động `git commit` & `git push` lên nhánh `main` (nếu có tin mới)

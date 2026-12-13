@@ -42,7 +42,7 @@ except Exception:
     SSL_CONTEXT = ssl.create_default_context()
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_JSON_PATH = os.path.join(PROJECT_ROOT, "public", "data", "news.json")
+OUTPUT_JSON_PATH = os.path.join(PROJECT_ROOT, "data", "news.json")
 
 JST = timezone(timedelta(hours=9))
 USER_AGENT = (

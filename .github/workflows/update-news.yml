@@ -48,13 +48,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [[ -z "$(git status --porcelain public/data/news.json)" ]]; then
-            echo "No changes detected in public/data/news.json. Skipping commit."
+          if [[ -z "$(git status --porcelain data/news.json)" ]]; then
+            echo "No changes detected in data/news.json. Skipping commit."
             exit 0
           fi
 
           JST_TIME=$(TZ='Asia/Tokyo' date '+%Y-%m-%d %H:%M JST')
-          git add public/data/news.json
+          git add data/news.json
           git commit -m "chore(news): auto-update Japanese news (${JST_TIME})"
           git pull --rebase --autostash origin main
           git push origin main

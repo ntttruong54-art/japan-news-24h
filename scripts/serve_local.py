@@ -10,12 +10,11 @@ import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PUBLIC_DIR = os.path.join(PROJECT_ROOT, "public")
 
 
 class JapanNewsHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory=PUBLIC_DIR, **kwargs)
+        super().__init__(*args, directory=PROJECT_ROOT, **kwargs)
 
     def end_headers(self):
         if self.path.startswith("/data/news.json"):
