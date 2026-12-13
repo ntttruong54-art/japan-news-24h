@@ -2,13 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "framework": null,
-  "outputDirectory": "public",
+  "buildCommand": "",
+  "outputDirectory": ".",
   "rewrites": [
-    { "source": "/", "destination": "/index.html" }
+    { "source": "/data/news.json", "destination": "/public/data/news.json" },
+    { "source": "/css/:path*", "destination": "/public/css/:path*" },
+    { "source": "/js/:path*", "destination": "/public/js/:path*" },
+    { "source": "/images/:path*", "destination": "/public/images/:path*" }
   ],
   "headers": [
     {
-      "source": "/data/news.json",
+      "source": "/(data|public/data)/news.json",
       "headers": [
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Access-Control-Allow-Methods", "value": "GET, HEAD, OPTIONS" },
@@ -17,7 +21,7 @@
       ]
     },
     {
-      "source": "/images/(.*)",
+      "source": "/(images|public/images)/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, immutable" }
       ]

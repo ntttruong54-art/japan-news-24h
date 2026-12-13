@@ -84,7 +84,7 @@ Từ lúc này, GitHub Actions sẽ tự động chạy đúng lịch `cron: '0 
 3. Ở màn hình cấu hình dự án, Vercel sẽ **tự động đọc file `vercel.json`** có sẵn trong dự án:
    - **Framework Preset:** `Other`
    - **Build Command:** *(để trống — không cần build nặng)*
-   - **Output Directory:** `public`
+   - **Output Directory:** `.` *(hoặc để mặc định theo `vercel.json`)*
 4. Bấm **`Deploy`** và đợi khoảng 5–10 giây.
 5. Xong! Bạn sẽ nhận được đường link chính thức dạng `https://japan-news-24h.vercel.app`.
 

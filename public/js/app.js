@@ -1,5 +1,5 @@
 (() => {
-  const DATA_URL = "/data/news.json";
+  const DATA_URLS = ["/data/news.json", "/public/data/news.json"];
   const INITIAL_FEED_COUNT = 24;
   const LOAD_STEP = 24;
 
@@ -462,9 +462,22 @@
     el.feedSection.classList.add("hidden");
 
     try {
-      const resp = await fetch(`${DATA_URL}?v=${Math.floor(Date.now() / 60000)}`);
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      const data = await resp.json();
+      const bust = Math.floor(Date.now() / 60000);
+      let data = null;
+      let lastErr = null;
+      for (const baseUrl of DATA_URLS) {
+        try {
+          const resp = await fetch(`${baseUrl}?v=${bust}`);
+          if (resp.ok) {
+            data = await resp.json();
+            break;
+          }
+          lastErr = new Error(`HTTP ${resp.status} (${baseUrl})`);
+        } catch (e) {
+          lastErr = e;
+        }
+      }
+      if (!data) throw lastErr || new Error("Không tải được news.json");
 
       state.payload = data;
       state.articles = Array.isArray(data.articles) ? data.articles : [];
@@ -483,7 +496,7 @@
     } catch (err) {
       el.loadingState.classList.add("hidden");
       el.errorState.classList.remove("hidden");
-      el.errorMessage.textContent = `Không thể tải dữ liệu từ ${DATA_URL} (${err.message}).`;
+      el.errorMessage.textContent = `Không thể tải dữ liệu bản tin (${err.message}).`;
     }
   }
 
