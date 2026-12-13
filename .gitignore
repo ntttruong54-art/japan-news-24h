@@ -6,3 +6,4 @@ venv/
 Thumbs.db
 .vercel/
 node_modules/
+dist/
