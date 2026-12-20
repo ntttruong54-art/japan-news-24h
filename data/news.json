@@ -1,9 +1,9 @@
 {
   "site": "Japan News 24h",
   "timezone": "Asia/Tokyo (JST, UTC+9)",
-  "last_updated": "2026-12-21T01:39:01+09:00",
-  "last_updated_jst": "2026/12/21 01:39 (JST)",
-  "last_updated_hhmm": "01:39",
+  "last_updated": "2026-12-21T05:23:49+09:00",
+  "last_updated_jst": "2026/12/21 05:23 (JST)",
+  "last_updated_hhmm": "05:23",
   "total": 90,
   "hot_count": 18,
   "real_thumbnail_count": 81,
@@ -12,25 +12,25 @@
       "id": "seiji",
       "vi": "Chính trị",
       "jp": "政治",
-      "count": 22
+      "count": 17
     },
     {
       "id": "shakai",
       "vi": "Xã hội",
       "jp": "社会",
-      "count": 36
+      "count": 34
     },
     {
       "id": "keizai",
       "vi": "Kinh tế",
       "jp": "経済",
-      "count": 4
+      "count": 11
     },
     {
       "id": "kokusai",
       "vi": "Quốc tế",
       "jp": "国際",
-      "count": 6
+      "count": 8
     },
     {
       "id": "tech",
@@ -42,20 +42,16 @@
       "id": "sports",
       "vi": "Thể thao",
       "jp": "スポーツ",
-      "count": 11
+      "count": 10
     },
     {
       "id": "culture",
       "vi": "Văn hóa",
       "jp": "暮らし・文化",
-      "count": 11
+      "count": 10
     }
   ],
   "sources": [
-    {
-      "name": "TBS NEWS DIG",
-      "count": 22
-    },
     {
       "name": "FNNプライムオンライン",
       "count": 22
@@ -65,30 +61,518 @@
       "count": 20
     },
     {
+      "name": "TBS NEWS DIG",
+      "count": 18
+    },
+    {
       "name": "Yahoo!ニュース",
-      "count": 17
+      "count": 18
     },
     {
       "name": "朝日新聞デジタル",
       "count": 9
+    },
+    {
+      "name": "東洋経済オンライン",
+      "count": 3
     }
   ],
   "articles": [
     {
-      "id": "nhk-ec8b9e97c9",
-      "title": "【最新情報】東京都心で初雪 関東南部平地積雪か 交通影響注意",
-      "summary": "【NHK】前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は東京の都心など各地で初雪が観測されました。このあと朝にかけては関東南部の平地で雪が積もるおそれがあるほか、路面が凍結する可能性もありま",
+      "id": "toyokeizai-d21e88d266",
+      "title": "「日本市場は本当に難しい」それでも韓国キアが攻める理由――新型電動バン「PV7」試乗と工場取材で見えたBtoB戦略の全貌 | ビジネス | 東洋経済オンライン",
+      "summary": "KIA(キア)――。日本人にとってはまだまだ馴染みのないブランドだが、グローバルの商用車・モビリティ業界において、その存在感は急速に高まっている。 今回、韓国で行われた「Kia PV7 Tec...",
+      "link": "https://toyokeizai.net/articles/-/966986",
+      "source": "東洋経済オンライン",
+      "source_id": "toyokeizai",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T05:15:00+09:00",
+      "published_jst": "2026/12/21 05:15 JST",
+      "thumbnail": "https://tk.ismcdn.jp/mwimgs/9/d/1200w/img_9d026aea0c13174c265976b39d3e41e4128293.jpg?nextgen=false",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-2f0c0d3755",
+      "title": "【最新情報】東京都心で初雪 関東南部平地で積雪 交通影響注意",
+      "summary": "【NHK】前線を伴う低気圧の影響で関東甲信の山沿いでは雪が強まり、20日は東京の都心など各地で初雪が観測され、関東南部の平地でもうっすらと積もっているところがあります。厳しい冷え込みで路面が凍結する可能性もあり",
       "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758",
       "source": "NHKニュース",
       "source_id": "nhk",
       "category": "shakai",
       "category_vi": "Xã hội",
       "category_jp": "社会",
-      "published_at": "2026-12-21T01:35:57+09:00",
-      "published_jst": "2026/12/21 01:35 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94758/20261220de94758_E0000294379_1_l.jpg",
+      "published_at": "2026-12-21T05:10:23+09:00",
+      "published_jst": "2026/12/21 05:10 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94758/20261220de94758_E0000294400_1_l.jpg",
       "has_real_thumbnail": true,
       "is_hot": true
+    },
+    {
+      "id": "tbs-75870e78ed",
+      "title": "「アベンジャーズ」と「デューン」、ダブルヒットで北米映画界に新記録",
+      "summary": "(ブルームバーグ):米ウォルト・ディズニーの映画『アベンジャーズ/ドゥームズデイ』と、米スカイダンス傘下のワーナー・ブラザース・ピクチャーズが手掛けた『デューン砂の惑星』シリーズ第3弾がそろって大ヒットを飛ばした。米国とカナダでの週末興行収入は過去最高の4億6500万ドル(約750",
+      "link": "https://newsdig.tbs.co.jp/articles/withbloomberg/3170627",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T05:01:03+09:00",
+      "published_jst": "2026/12/21 05:01 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/2/6/1200xm/img_26542ed1a50a25b69ab1b475d33e4bb9335269.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "fnn-2f64928c41",
+      "title": "【倒産】ペーパーレス化で印刷需要が縮小...官公庁とも取引した新潟市江南区の印刷会社が破産 原材料高騰も追い打ち 負債額約9500万円",
+      "summary": "新潟市江南区の印刷業「スタッフラン」が新潟地裁から破産開始決定を受けたことが分かりました。民間の信用調査会社・東京商工リサーチにによりますと、スタッフランはオフセット印刷業者で、新潟県や新潟市、五泉市などの官公庁をはじめ、一般企業を主要な取引先としていました。ただ、従前から採算が厳しく、累積赤字を抱えた運営が続いていました。その後、オフィスなどでのペーパーレス化や各種資料のデジタル化が進んで市場が縮小。原材料費の高騰で採算割れとなり、債…",
+      "link": "https://www.fnn.jp/articles/-/1175412",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/2/a/1200/img_2a52656acc37a39c278d41552cf3c36e639139.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "fnn-da1582c337",
+      "title": "“ドン”蔵内勇夫前議長きょう21日に証人尋問 TNCでライブ配信 金銭授受疑惑や海外視察問題 福岡県議会の百条委員会 自らの認識や関与が焦点に",
+      "summary": "福岡県議会の金銭授受疑惑や海外視察問題を調査する百条委員会は、21日に蔵内勇夫前議長などに対する証人尋問を行います。“県議会のドン”と呼ばれ、8月に議員辞職した蔵内氏がどのような説明をするかが焦点です。正副議長ポストをめぐる金銭授受疑惑正副議長ポストをめぐる金銭授受疑惑では、7月に吉松源昭県議が自らの議長就任にあたり蔵内氏など自民党県議団の幹部らに金銭を支払ったと証言したのを始め、自民党の江藤秀之県議、樋口明県議、民主系会派に所属してい…",
+      "link": "https://www.fnn.jp/articles/-/1175413",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "seiji",
+      "category_vi": "Chính trị",
+      "category_jp": "政治",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/1/2/1200/img_12bf1a21f0569f4667b46497336b5cf836935.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "fnn-d895321eab",
+      "title": "「卵は1日1個まで」は誤解!では何個まで食べていい?「賞味期限が近いからゆで卵」は逆効果?【卵記事3選】",
+      "summary": "冷蔵庫の定番食材「卵」ですが、実は誤解されやすいポイントが意外と多いもの。「1日に何個まで食べていいの?」「賞味期限が近いからゆで卵にしておこうはNG?」「電子レンジで爆発させない方法は?」知っているようで知らなかった卵の豆知識、3つの記事を紹介する",
+      "link": "https://www.fnn.jp/articles/-/1173438",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/4/3/1200/img_431bc295a37590d620ae3e9a5aaa9a6e442172.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "fnn-171bbc1246",
+      "title": "忘新年会で仕事の話はアリ?部下は「説教NG」上司は「発言控える」 職場の飲み会で浮かび上がった世代間の意識の違い 新潟",
+      "summary": "忘新年会シーズンを迎え、飲み会が増えている人も多いのではないだろうか。そこで、職場での飲み会事情を調査。飲み会での会話に困った経験はないか、街で話を聞いた。そもそも普段から飲み会に積極的に参加しているのか、新潟市で調査すると...20代男性:チームとのコミュニケーションというのもあると思うので、仕事の向上というところで結構飲みに行くことは多い。話を聞いた8割ほどが職場の人との関係性を深めるために参加すると回答。ここで気になるギモン。職場…",
+      "link": "https://www.fnn.jp/articles/-/1174211",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/d/f/1200/img_dfe4e00e782c20d76f0115ef5071caba829644.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "toyokeizai-565b05ac97",
+      "title": "文系・理系の学生が選んだ「就職人気企業ランキング」...《約3万票を集計》してわかった実態 | ライフ | 東洋経済オンライン",
+      "summary": "就職活動の早期段階で学生から注目を集める企業は、文系と理系でどのような違いがあるのでしょうか。業界ごとの人気傾向や、双方で評価の高い企業とは?",
+      "link": "https://toyokeizai.net/articles/-/967956",
+      "source": "東洋経済オンライン",
+      "source_id": "toyokeizai",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "https://tk.ismcdn.jp/mwimgs/8/4/1200w/img_84734791587d74d6df3e614a6120bc8385785.jpg?nextgen=false",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "asahi-76e6ac9cef",
+      "title": "立命大が甲子園ボウル3連覇 スペシャルプレー駆使し、関学大を破る",
+      "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
+      "link": "http://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html",
+      "source": "朝日新聞デジタル",
+      "source_id": "asahi",
+      "category": "sports",
+      "category_vi": "Thể thao",
+      "category_jp": "スポーツ",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "published_jst": "2026/12/21 05:00 JST",
+      "thumbnail": "/images/fallbacks/sports.svg",
+      "has_real_thumbnail": false,
+      "is_hot": false
+    },
+    {
+      "id": "nhk-ee214d0bf8",
+      "title": "陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経緯捜査",
+      "summary": "【NHK】陸上自衛隊の25歳の隊員が死亡した事件で、「私的な訓練」と称した集まりが行われていた4日間、死亡した隊員に対し夜間を含め断続的に暴行が行われた疑いがあることが捜査関係者への取材で分かりました。警察は隊",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94756",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:54:54+09:00",
+      "published_jst": "2026/12/21 04:54 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94756/20261220de94756_E0000294372_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-322c815225",
+      "title": "「北海道・三陸沖後発地震注意情報」冬の避難 想定した備えを",
+      "summary": "【NHK】今月18日に北海道東方沖で発生した大地震を受けて、「北海道・三陸沖後発地震注意情報」が発表されています。21日は、北日本を中心に厳しい冷え込みとなっています。日ごろからの備えを改めて確認するとともに",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94791",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:49:12+09:00",
+      "published_jst": "2026/12/21 04:49 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94791/20261221de94791_E0000294409_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-41e26df1dd",
+      "title": "農作業小屋3棟が全焼 1人死亡 山形・大江町",
+      "summary": "きのう午前、山形県大江町で農作業小屋3棟が全焼する火災があり、焼け跡から1人の遺体が見つかりました。警察などによりますと、きのう午前11時半ごろ、山形県大江町で農作業小屋から炎が上がっているのを近くの住民が見つけ119番通報しました。火はおよそ3時間後に消し止められましたが、農作業",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170625",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:48:02+09:00",
+      "published_jst": "2026/12/21 04:48 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/b/1200xm/img_4b9216e4058639b422f55fbb06cf7030415098.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-534422f4c7",
+      "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+      "summary": "【NHK】前線を伴う低気圧が日本の東へ通過している影響で、関東甲信の山沿いでは雪が強まったところがあり、一部の交通機関に影響が出ています。 天気予報も 最新の気象情報もアプリで 天気予報も 最新の気象情報",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94789",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:47:21+09:00",
+      "published_jst": "2026/12/21 04:47 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94789/20261221de94789_E0000294386_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-506062fd14",
+      "title": "共同住宅に男性遺体 なた所持の疑いで女(40)逮捕 北海道・弟子屈町",
+      "summary": "おととい、北海道東部の弟子屈町の共同住宅で、男性の遺体が見つかりました。警察は、同じ共同住宅に住む女をなたを所持していた疑いで逮捕し、男性が死亡した事情を知っているとみて調べています。記者「男性が遺体で見つかった共同住宅の前です。未明には血痕のようなものが雪の上に残っていましたが、",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170626",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:41:38+09:00",
+      "published_jst": "2026/12/21 04:41 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/5/a/1200xm/img_5a122462f584907bf2c5be237756d1ca352063.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-95e013d6e1",
+      "title": "ウクライナ軍“クリミア橋 通行すべて停止” 新たな攻撃で",
+      "summary": "【NHK】ウクライナ軍は、ロシアが一方的に併合したウクライナ南部のクリミアとロシアを結ぶ橋を新たに攻撃し、20日、鉄道部分の通行をできなくしたと発表しました。橋は先月の攻撃ですでに道路部分が崩落しており、ウクラ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94794",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "kokusai",
+      "category_vi": "Quốc tế",
+      "category_jp": "国際",
+      "published_at": "2026-12-21T04:33:35+09:00",
+      "published_jst": "2026/12/21 04:33 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94794/20261221de94794_E0000294401_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-1ee687a52d",
+      "title": "山形市で住宅火災 2人が遺体で見つかる",
+      "summary": "【NHK】20日夜、山形市で住宅が焼ける火事があり、焼け跡から2人が遺体で見つかりました。この家に住む60代の男性と80代のその母親と連絡が取れないということで、警察が確認を進めています。 20日午後8時1",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94802",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T04:31:32+09:00",
+      "published_jst": "2026/12/21 04:31 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94802/20261221de94802_E0000294404_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "toyokeizai-c559189890",
+      "title": "JR東、鉄道と新ラグビーチームの「意外な共通点」 グリーンウォリアーズ東葛、選手の「勤務先」は? | ビジネス | 東洋経済オンライン",
+      "summary": "JR東日本が「NECグリーンロケッツ東葛」を引き継いで発足した新ラグビーチーム「JR東日本グリーンウォリアーズ(GW)東葛」の初戦が12月13日に行われました。鉄道とラグビーの「共通点」とは?初戦の...",
+      "link": "https://toyokeizai.net/articles/-/967911",
+      "source": "東洋経済オンライン",
+      "source_id": "toyokeizai",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T04:30:00+09:00",
+      "published_jst": "2026/12/21 04:30 JST",
+      "thumbnail": "https://tk.ismcdn.jp/mwimgs/b/b/1200w/img_bb936814fd9bdf55e00ede1f5e106698766852.jpg?nextgen=false",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-6849a74b58",
+      "title": "トランプ氏「レームダック」で年越しへ、身内からの反発で求心力低下",
+      "summary": "(ブルームバーグ):トランプ米大統領は国内外で求心力が低下する中で2027年を迎える。上下両院で民主党が多数派を握る議会と対峙(たいじ)するのは、大統領に就任して以来初めてのことだ。各国首脳の間でもトランプ氏に異を唱える動きが強まっている。足元では、身内の共和党からも反発が相次いで",
+      "link": "https://newsdig.tbs.co.jp/articles/withbloomberg/3170624",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T04:01:03+09:00",
+      "published_jst": "2026/12/21 04:01 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/8/1200xm/img_48d399b4d441831d7ff6882cabbe807b593169.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-dfd41fdcd2",
+      "title": "火災現場から2人の遺体 山形市肴町の住宅火災は鎮火...しかし世帯主の男性と家族1人と連絡取れず(山形)",
+      "summary": "20日夜、山形県山形市肴町の住宅で火事があり、火は21日午前1時21分に鎮火しました。現場の住宅内から2人の遺体が見つかり、警察が身元の確認を進めています。消防によりますと20日午後8時15分ごろ、近くの人から「家が燃えています」などと通報がありました。現場は山形市立第七小学校の近",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170619",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T02:58:11+09:00",
+      "published_jst": "2026/12/21 02:58 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/8/4/1200xm/img_84b85cbd4f3f0ad1301c602f06b9e0fc76828.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-29b3f1a8cd",
+      "title": "宮城県で最大震度1の地震 宮城県・登米市、大崎市、涌谷町、石巻市",
+      "summary": "21日午前2時51分ごろ、宮城県で最大震度1を観測する地震がありました。気象庁によりますと、震源地は宮城県北部で、震源の深さはおよそ20km、地震の規模を示すマグニチュードは2.9と推定されます。この地震による津波の心配はありません。最大震度1を観測したのは、宮城県の登米市、大崎市",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170620",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T02:55:33+09:00",
+      "published_jst": "2026/12/21 02:55 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/4/1200xm/img_e462b62535fd1d062ad7292915be5e86272297.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-b35accf8d1",
+      "title": "中村敬斗が勝ち越し弾も終盤にまさかの同点ゴール、リヨンは格下相手にPK戦で薄氷の勝利",
+      "summary": "■サッカー・フランスカップ(ラウンド64) リヨン ー ナンシー(日本時間20日~21日、リヨン)中村敬斗(26)が所属するリヨンが本拠地で行われたフランスカップでナンシー(2部)と対戦し、2ー2のドロー。PK戦の末に4ー1で勝利した。先制されたリヨンは前半25分にセットプレーから",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170595",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "sports",
+      "category_vi": "Thể thao",
+      "category_jp": "スポーツ",
+      "published_at": "2026-12-21T02:46:03+09:00",
+      "published_jst": "2026/12/21 02:46 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200xm/img_6eb305e459d36e7bc16f9b3035b95a08594515.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "nhk-f711d4170e",
+      "title": "イスラエル新政権に大規模抗議デモでまた混乱 収束見通せず",
+      "summary": "【NHK】イスラエルでは20日にかけて、ネタニヤフ前首相の支持者らが先週に続いて新政権への大規模な抗議デモを行い、一部が暴徒化して警察官に石を投げつけるなどしました。40人以上の警察官がけがをしたということです",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94753",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "kokusai",
+      "category_vi": "Quốc tế",
+      "category_jp": "国際",
+      "published_at": "2026-12-21T02:43:11+09:00",
+      "published_jst": "2026/12/21 02:43 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94753/20261220de94753_E0000294366_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "nhk-9b4c2ce313",
+      "title": "米映画の中国先行上映が中止に ダライ・ラマ関連発言に反発か",
+      "summary": "【NHK】中国各地で予定されていたアメリカの人気SF映画の先行上映が中止となり、制作チームのメンバーが主人公の衣装について、チベット仏教の最高指導者、ダライ・ラマ14世の服装に着想を得たと述べたことに中国側が反",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94747",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "kokusai",
+      "category_vi": "Quốc tế",
+      "category_jp": "国際",
+      "published_at": "2026-12-21T02:39:48+09:00",
+      "published_jst": "2026/12/21 02:39 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94747/20261220de94747_E0000294357_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-765f390ca0",
+      "title": "山形市肴町の住宅火災 現場から2人の遺体みつかる この家に住む女性と息子か...住人とは未だ連絡が取れず",
+      "summary": "20日夜、山形県山形市肴町で住宅が燃える火事があり、現場の焼け跡から2人の遺体が見つかりました。今後警察が身元の確認をすすめるとみられます。※サムネは視聴者提供消防によりますと20日の午後8時15分ごろ、近くの人から「家が燃えています」などと通報がありました。現場は山形市立第七小学",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170588",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T02:37:34+09:00",
+      "published_jst": "2026/12/21 02:37 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/8/4/1200xm/img_84b85cbd4f3f0ad1301c602f06b9e0fc76828.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-4ceff2b0ce",
+      "title": "【スキージャンプ】伊藤有希が今季初V、ビッグジャンプ2本揃えW杯通算11勝目、丸山希が3位で日本勢W表彰台",
+      "summary": "■FISスキージャンプW杯・個人第10戦(日本時間20日~21日、スイス・エンゲルベルク)スイス・エンゲルベルクでジャンプ女子ワールドカップ(W杯)第10戦が行われ、今シーズン限りでの引退を表明している伊藤有希(32、土屋ホーム)が合計280.3点で今季初優勝を果たし、W杯通算11",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170618",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "sports",
+      "category_vi": "Thể thao",
+      "category_jp": "スポーツ",
+      "published_at": "2026-12-21T02:25:12+09:00",
+      "published_jst": "2026/12/21 02:25 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/5/e/1200xm/img_5e6cc7c069305fc3ff5e499195fb6ac2882106.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-15b8c02c35",
+      "title": "川根本町で車が衝突する事故 軽乗用車運転の男性が重体=静岡県警",
+      "summary": "12月20日夕方、川根本町で軽乗用車と乗用車が衝突する事故がありました。この事故で軽乗用車を運転していた男性が重体です。12月20日午後6時半頃、川根本町千頭の県道で、軽乗用車と乗用車が衝突しました。この事故で、軽乗用車を運転していた男性が病院に運ばれましたが重体となっていて、乗用",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170614",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-21T02:09:00+09:00",
+      "published_jst": "2026/12/21 02:09 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/d/1/1200xm/img_d11331f5c6ee0bf5a7a0d3cb6228cd78347491.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-cdcf088ef8",
+      "title": "「段ボール箱に現金を入れて送って」息子名乗る人物からの電話で1100万円だまし取られる オレオレ詐欺被害=静岡・浜松市",
+      "summary": "静岡県浜松市に住む高齢男性が、息子を名乗る人物からの電話で現金1100万円をだまし取られる特殊詐欺事件がありました。詐欺の被害に遭ったのは、浜松市に住む無職の80代の男性です。警察によりますと11月下旬頃、男性に息子を名乗る人物から「扁桃腺炎になった。実は5年前から仮想通貨の投資を",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170613",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T02:06:03+09:00",
+      "published_jst": "2026/12/21 02:06 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/1/d/1200xm/img_1d1dc8fb3b05c1049a0e8f2f066dec7f367957.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-25a02b7a83",
+      "title": "「AIなど要らない」と富豪ウォルトン氏、巨額投資の優先順位に疑問",
+      "summary": "(ブルームバーグ):米小売り大手ウォルマートの創業者が残した巨額の資産を受け継ぐクリスティ・ウォルトン氏は、AI関連支出の急増に強い懸念を示し、この技術はいずれ人類と地球に害をもたらすと警告した。「率直に言って、私はAIなど要らない」とウォルトン氏はインタビューで語った。「本来お金",
+      "link": "https://newsdig.tbs.co.jp/articles/withbloomberg/3170612",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-21T02:01:05+09:00",
+      "published_jst": "2026/12/21 02:01 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/2/4/1200xm/img_24ece1b09a834492a3ce5f118101b8b7636849.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-a892f2d5be",
+      "title": "釧路で住宅が焼け1人死亡 住民の男性と連絡が取れず",
+      "summary": "12月20日夕方、北海道釧路市の住宅で火事があり、焼け跡から住民とみられる男性の遺体が見つかりました。警察によりますと、20日午後5時ごろ、北海道釧路市興津2丁目の木造2階建ての住宅が全焼し、焼け跡から男性とみられる遺体が見つかりました。目撃者「ボンという音がして、カーテンを開けた",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170604",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T01:42:15+09:00",
+      "published_jst": "2026/12/21 01:42 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/b/8/1200xm/img_b8ce9250a28eaca3c0d08a967af06ba5344806.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-18be1235bc",
+      "title": "釣り中に海転落、小5男児が死亡 島根・浜田市",
+      "summary": "きのう、島根県浜田市で釣りをしていた小学5年生の男の子が海に転落する事故があり、ヘリで救助されましたが、病院で死亡が確認されました。きのう午後2時40分ごろ、警察から浜田海上保安部に、「魚釣り中の親子が海中転落し漂流中」との通報がありました。現場に到着した島根県防災ヘリと海保のヘリ",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170607",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T01:39:52+09:00",
+      "published_jst": "2026/12/21 01:39 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/c/3/1200xm/img_c33665d2eba1ef79a8743f8470be88e3205581.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-879cee1f02",
+      "title": "関東甲信で大雪おそれ、都心でも積雪の可能性 交通影響に注意",
+      "summary": "関東甲信ではきょう(21日)朝にかけて大雪が予想されていて、東京都心でも雪が積もる可能性があります。気象庁はきのう(20日)、東京都心で初雪を観測したと発表しました。平年より14日早く、昨シーズンより13日早い初雪です。気象庁によりますと、きょう午後6時までの24時間に降る雪の量は",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3170606",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-21T01:39:18+09:00",
+      "published_jst": "2026/12/21 01:39 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/7/d/1200xm/img_7dbbee1c8a8d7a67ea96c859d4d65186475622.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
     },
     {
       "id": "tbs-6bcf542f3c",
@@ -104,7 +588,7 @@
       "published_jst": "2026/12/21 01:26 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/c/a/1200xm/img_ca77b8aa0d593fb742bd72bb95aecfd7308228.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-8a76905ad4",
@@ -120,23 +604,7 @@
       "published_jst": "2026/12/21 01:10 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/4/1200xm/img_443fe80606ef451494a180880facfe3a610598.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
-      "id": "tbs-b35accf8d1",
-      "title": "中村敬斗が勝ち越し弾も終盤にまさかの同点ゴール、リヨンは格下相手にPK戦で薄氷の勝利",
-      "summary": "■サッカー・フランスカップ(ラウンド64) リヨン ー ナンシー(日本時間20日~21日、リヨン)中村敬斗(26)が所属するリヨンが本拠地で行われたフランスカップでナンシー(2部)と対戦し、2ー2のドロー。PK戦の末に4ー1で勝利した。先制されたリヨンは前半24分にセットプレーから",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170595",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-21T00:58:53+09:00",
-      "published_jst": "2026/12/21 00:58 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200xm/img_6eb305e459d36e7bc16f9b3035b95a08594515.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-48ddae7d49",
@@ -152,7 +620,7 @@
       "published_jst": "2026/12/21 00:56 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/3/3/1200/img_33f70b2959c04ffc4bb405ccfd1dbb8e766015.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-ee4c09bdf6",
@@ -168,7 +636,7 @@
       "published_jst": "2026/12/21 00:55 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/1/3/1200/img_1369a61fe4b158485c72bf143c48b682821043.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-787675f607",
@@ -184,7 +652,7 @@
       "published_jst": "2026/12/21 00:53 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/d/1/1200/img_d12144b035a40bbbbf44107ff7ce6a19589020.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-f420221684",
@@ -200,7 +668,7 @@
       "published_jst": "2026/12/21 00:51 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/f/7/1200/img_f78875d9299b0e7a619e3f8b5f9c0e5c588256.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-566c7f3ef7",
@@ -216,7 +684,7 @@
       "published_jst": "2026/12/21 00:40 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/d/0/1200/img_d0708fde6b4315c564077431555ba04415434.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-f1756f23dc",
@@ -232,7 +700,7 @@
       "published_jst": "2026/12/21 00:34 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/1/5/1200/img_15368011ee8d58228000999301428a0218623.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-3e58b78bbd",
@@ -248,7 +716,7 @@
       "published_jst": "2026/12/21 00:30 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/3/d/1200xm/img_3dd61dfa805964082f469e4a7d154fa4137829.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "nhk-314b90dfa8",
@@ -260,11 +728,11 @@
       "category": "shakai",
       "category_vi": "Xã hội",
       "category_jp": "社会",
-      "published_at": "2026-12-21T00:28:06+09:00",
+      "published_at": "2026-12-21T00:28:00+09:00",
       "published_jst": "2026/12/21 00:28 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000294374_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-a781f0971f",
@@ -280,7 +748,7 @@
       "published_jst": "2026/12/21 00:24 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/1/9ac93fd38d97d300e49effcaff1354be47a3b814387a404cd5a50d0c28b16e33.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "nhk-669c099e93",
@@ -296,39 +764,7 @@
       "published_jst": "2026/12/21 00:21 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
-      "id": "tbs-27a6854bb9",
-      "title": "JR中央本線 高尾~小淵沢駅間の上下線で運転再開 【午後11時55分ごろ】",
-      "summary": "JR中央本線は相模湖~高尾駅間で、倒竹があり、この影響で高尾~小淵沢駅間の上下線で運転を見合わせていましたが、23時55分ごろに運転を再開しました。この区間では上下線で遅れが出ています。",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170598",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-21T00:13:41+09:00",
-      "published_jst": "2026/12/21 00:13 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/9/3/1200xm/img_93b6e6fe182f1eaf16fe18966b10552b115212.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
-      "id": "tbs-ed164b6379",
-      "title": "山形市肴町の火災 住宅の2人と連絡が取れていないことがわかる 高齢の女性とその息子か...警察が確認をすすめる",
-      "summary": "20日の夜、山形県山形市肴町で住宅が燃える火事がありました。この火事で、住人2人と連絡が取れていない状況であることがわかりました。火は午後9時22分に鎮圧されましたが、20日夜遅くの時点でもまだ鎮火には至っていません。※サムネは視聴者提供消防によりますと、20日の午後8時15分ごろ",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170597",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-21T00:13:18+09:00",
-      "published_jst": "2026/12/21 00:13 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/8/4/1200xm/img_84b85cbd4f3f0ad1301c602f06b9e0fc76828.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "nhk-c3c1a93b85",
@@ -344,7 +780,7 @@
       "published_jst": "2026/12/21 00:11 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94520/20261220de94520_E0000294239_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-c5f7254461",
@@ -360,7 +796,7 @@
       "published_jst": "2026/12/21 00:10 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/0b964e72f2b5f4e27a15b3c99e659712a9a283520ec31a04125769813bb0be92.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "asahi-27e3c515c8",
@@ -395,22 +831,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-4b656ffff8",
-      "title": "佐賀県知事選 現職の山口祥義氏が18万票余り獲得し4回目の当選",
-      "summary": "任期満了に伴う佐賀県知事選挙は20日、投開票が行われ、現職の山口祥義氏が再選を果たしました。佐賀県知事選挙は20日投開票が行われ、現職の山口祥義氏が18万票余りを獲得し、4回目の当選を果たしました。知事選では、県立大学の建設計画や西九州新幹線の未整備区間などが争点となっていました。",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170594",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T23:47:15+09:00",
-      "published_jst": "2026/12/20 23:47 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/0/0/1200xm/img_0035cac006848eed4ef8e27dbd21d9f8104653.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-2f9d52d173",
       "title": "BMSG 新育成プロジェクトを発表",
       "summary": "24名のBMSG TRAINEEから新グループ誕生 SKY-HIが率いるマネジメント/レーベル・BMSGが、BE:FIRST、MAZZEL、STARGLOWに続く新たなボーイズグループ結成に向けた育",
@@ -427,22 +847,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-db699265ad",
-      "title": "【佐賀県知事選挙】現職の山口祥義氏が4回目の当選",
-      "summary": "任期満了に伴う佐賀県知事選挙は20日に投開票が行われ、無所属で現職の山口祥義氏(61)が4回目の当選を果たしました。<得票数>山口祥義(無・現)180,675票吉田ゆかり(無・新)144,424票",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170593",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T23:45:17+09:00",
-      "published_jst": "2026/12/20 23:45 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/1/8/1200xm/img_181e342393158ea8845da62c396ef3961025742.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "fnn-ad8e980984",
       "title": "投票率50.63% 前回を17ポイント上回る 現職・新人の2氏が保守分裂の激戦 佐賀県知事選挙",
       "summary": "20日に投開票が行われた佐賀県知事選挙は、投票率50.63%だった。4年前の前回(33.28%)を17ポイント上回った。知事選には現職の山口祥義(無・現)氏と吉田ゆかり(無・新)氏の2人が立候補。自民党が両者を「支持」、保守分裂の激しい選挙戦となった。【開票結果】山口祥義(無・現)18万0675吉田ゆかり(無・新)14万4424票",
@@ -455,22 +859,6 @@
       "published_at": "2026-12-20T23:28:00+09:00",
       "published_jst": "2026/12/20 23:28 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/3/1200/img_e3281c2aeab50563c5c2c9688b05f29d24484.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-5125b72b3e",
-      "title": "【速報】山形市下条町の共同住宅で火災 、1人けが 午後10時49分に鎮圧",
-      "summary": "20日の夜に、山形県山形市下条町で火災がありました。ケガ人がいるとの情報があります。午後10時半ごろ、近隣の人から「火事です。アパートの部屋から炎と煙が出ています」など消防に通報がありました。消防によると、火災は共同住宅の一室から発生したということです。かけつけた消防が放水を行い、",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170589",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T23:22:57+09:00",
-      "published_jst": "2026/12/20 23:22 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/5/4/1200xm/img_54c8fbb568987f48d8561df3d7dd084d590417.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -503,22 +891,6 @@
       "published_at": "2026-12-20T23:16:00+09:00",
       "published_jst": "2026/12/20 23:16 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/1/6/1200/img_1636c655cc061ee14e485cb2d667035f16018.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-bb3140ff1b",
-      "title": "JR中央本線 運転再開見込みは0時頃に変更 高尾~小淵沢駅間の上下線で運転を見合わせ 倒竹の影響 【午後10時59分現在】",
-      "summary": "JR中央本線は相模湖~高尾駅間で、倒竹があり、この影響で高尾~小淵沢駅間の上下線で運転を見合わせています。JR東日本では運転の再開は23時頃を見込んでいるとしていましたが、運転再開見込を0時00分頃に変更しました。現在、倒竹の撤去作業を行っていて、時刻は状況により前後する場合があり",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170587",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-20T23:14:02+09:00",
-      "published_jst": "2026/12/20 23:14 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/9/3/1200xm/img_93b6e6fe182f1eaf16fe18966b10552b115212.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -619,22 +991,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-31dbb298fe",
-      "title": "山形市肴町の火災 高齢女性と息子の2人暮らしとの情報 逃げ遅れの可能性...鎮圧された現場で消防が捜索か",
-      "summary": "20日夜、山形県山形市肴町で住宅が燃える火事があり、火は午後9時22分に鎮圧されましたが、警察は家主と連絡が取れていないとしていて、この家に住む女性と息子の2人が逃げ遅れている可能性があることがわかりました。※サムネは視聴者提供近所の人は、火災のあった家には高齢の女性と息子が2人で",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170585",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-20T22:53:49+09:00",
-      "published_jst": "2026/12/20 22:53 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/8/4/1200xm/img_84b85cbd4f3f0ad1301c602f06b9e0fc76828.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-55628844ef",
       "title": "真空ジェシカ またもM-1優勝逃す",
       "summary": "漫才日本一決定戦『M-1グランプリ2026』(ABCテレビ・テレビ朝日系)決勝戦が、20日に生放送(後6:30)。お笑いコンビ・豪快キャプテンが、過去最多1万2663組となるエントリーの中から、22",
@@ -699,22 +1055,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-13cfe663fd",
-      "title": "【交通情報】中国道で複数台の車が絡む事故 上り線・下関~小月IC間が通行止めに 山口",
-      "summary": "山口県警高速隊によりますと、20日、山口県下関市の中国道・上り線で、複数台の車が絡む事故がありました。この事故の影響で、午後8時40分すぎから上り線・下関~小月IC間が通行止めとなっています。また、男性2人が病院に搬送されましたが、重傷ではないということです。",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170570",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "kokusai",
-      "category_vi": "Quốc tế",
-      "category_jp": "国際",
-      "published_at": "2026-12-20T22:37:16+09:00",
-      "published_jst": "2026/12/20 22:37 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/d/0/1200xm/img_d0a4f62439d5ea60828fdf338f77c61e228787.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "asahi-13102ef11c",
       "title": "JR山手線の外回りで一時運転見合わせ 品川-大崎で信号機トラブル",
       "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
@@ -759,22 +1099,6 @@
       "published_at": "2026-12-20T22:30:00+09:00",
       "published_jst": "2026/12/20 22:30 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/3/1200/img_e3281c2aeab50563c5c2c9688b05f29d24484.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-2fbc30802f",
-      "title": "山形市肴町の火災は鎮圧状態に 依然として家主と連絡取れず 逃げ遅れがいるか確認中",
-      "summary": "20日夜、山形県山形市肴町で住宅が燃える火事があり、火は通報から約1時間後の午後9時22分に鎮圧されました。警察によりますと、家主と連絡が取れていないということです。消防によりますと午後8時15分ごろ、近くの人から「家が燃えています」などと通報がありました。現場は山形市立第七小学校",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170584",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T22:29:47+09:00",
-      "published_jst": "2026/12/20 22:29 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/1/7/1200xm/img_17696f6d1ae6abd2d7fff0d49f1c62e31292238.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -843,38 +1167,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-63bdf02136",
-      "title": "【速報】阿久根市長選挙 元副市長・松﨑裕介氏(65)が初当選 県内初の電子投票、開票開始が20分遅れ 鹿児島",
-      "summary": "任期満了に伴う鹿児島県阿久根市長選挙はきょう20日夜、開票が行われ、元副市長の松﨑裕介さんが初当選しました。阿久根市長選挙は、開票の結果、▼元副市長の松﨑裕介さん(65)が5651票、▼元市議の白石純一さん(65)が2909票、▼元市議の渡辺久治さん(70)が769票で、松﨑さんが",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170568",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T22:19:42+09:00",
-      "published_jst": "2026/12/20 22:19 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/1/1200xm/img_e10b7e5a1307a0fee9c215524a9063e6103241.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-35779e2443",
-      "title": "高速道路を走行中の観光バスが炎上 右後ろから煙が出て路肩に緊急停止 乗客ら43人は全員避難してけが人なし 北海道の道央道・岩見沢SA付近一部通行止め",
-      "summary": "12月20日夕方、北海道岩見沢市の高速道路で走行中の観光バスが炎上しました。バスには乗客ら43人が乗っていましたが、けが人はいませんでした。視聴者撮影(20日午後6時ごろ)12月20日午後6時ごろ、北海道岩見沢市の道央自動車道・上り線の岩見沢SA付近で、富良野から札幌に向かっていた",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170572",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "keizai",
-      "category_vi": "Kinh tế",
-      "category_jp": "経済",
-      "published_at": "2026-12-20T22:19:03+09:00",
-      "published_jst": "2026/12/20 22:19 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/6/1200xm/img_e6202e3ae9592b3d9d3762ecb2ca2676302949.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "fnn-a4a94ca8c8",
       "title": "現職・山口祥義氏「佐賀県の前進につながると確信」 佐賀県知事選で当選確実",
       "summary": "20日に投票があった佐賀県知事選挙は、現職の山口祥義氏が4回目の当選を確実にした。山口氏は選挙事務所で「佐賀県の前進につながると確信した」「来年になるといっぱい結果が出る。楽しみにしてほしい」と話した",
@@ -887,22 +1179,6 @@
       "published_at": "2026-12-20T22:19:00+09:00",
       "published_jst": "2026/12/20 22:19 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/b/9/1200/img_b961080335b642591a5022e4487f900412655.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-05313151a9",
-      "title": "山形市肴町の住宅火災、家主と連絡つかず 逃げ遅れがいることも視野に確認を進める",
-      "summary": "20日夜、山形市肴町で住宅が燃える火事がありました。警察によりますと、家主と連絡が取れていないということで、逃げ遅れがいる可能性があります。また現場周辺には、広範囲にわたって規制が敷かれ、消火活動が続いています。消防によりますと午後8時15分ごろ、付近の人から「家が燃えています」な",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170579",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T22:18:44+09:00",
-      "published_jst": "2026/12/20 22:18 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/c/1200xm/img_ecb8afe0a574e01fb4452bc7a7e277971913310.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -923,38 +1199,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-c32dcf380d",
-      "title": "「知らない男が家にいた」と110番通報 酒に酔った状態で台所に侵入か 住居侵入の疑いで自称・ブラジル国籍の男逮捕 新潟・長岡市",
-      "summary": "新潟県長岡市の住宅に侵入したとして、会社員の男が19日に逮捕されました。住居侵入の疑いで緊急逮捕されたのは、長岡市平島に住む会社員で、自称・ブラジル国籍の男(27)です。警察によりますと、男は19日午前9時すぎ、長岡市内の住宅に正当な理由なく侵入した疑いが持たれています。住人の女性",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170581",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T22:17:59+09:00",
-      "published_jst": "2026/12/20 22:17 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/b/f/1200xm/img_bf4ca31da18edc082362b48eb1551953649326.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-2acdfcd8dc",
-      "title": "佐賀県知事選挙・開票速報(22時15分現在)",
-      "summary": "佐賀県知事選挙 開票速報(22時15分現在・サガテレビ調べ)【開票率】70.99%●現職・山口祥義氏(当選確実)127,598票●新人・吉田ゆかり氏103,486票",
-      "link": "https://www.fnn.jp/articles/-/1175336",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T22:15:00+09:00",
-      "published_jst": "2026/12/20 22:15 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/3/1200/img_e3281c2aeab50563c5c2c9688b05f29d24484.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-adf4df9eec",
       "title": "M-1 豪快キャプテンが優勝",
       "summary": "漫才日本一決定戦『M-1グランプリ2026』(ABCテレビ・テレビ朝日系)決勝戦が、20日に生放送(後6:30)。お笑いコンビ・豪快キャプテンが、過去最多1万2663組となるエントリーの中から、22",
@@ -967,38 +1211,6 @@
       "published_at": "2026-12-20T22:10:09+09:00",
       "published_jst": "2026/12/20 22:10 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/560b682e79aca7dc3de8e44ac557797740a6b71620b1e041ef749e85894c1d58.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-f4f4ce9981",
-      "title": "検問で免許証の提示を求めたら急発進で逃走 無免許運転で運転か 会社員の男(26)を逮捕 新潟・中央区",
-      "summary": "新潟市中央区の市道で18日、無免許で乗用車を運転したとして、26歳の男が逮捕されました。男は容疑を認めているということです。無免許運転の疑いで逮捕されたのは、新潟市東区東明に住む会社員の男(26)です。警察によりますと、男は18日午後11時半ごろ、新潟市中央区笹口の市道で無免許運転",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170580",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T22:09:48+09:00",
-      "published_jst": "2026/12/20 22:09 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/9/3/1200xm/img_9378940e3183bfbbb128a9c332089675709033.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-767a479efc",
-      "title": "佐賀県知事選挙・開票速報(22時現在)",
-      "summary": "佐賀県知事選挙 開票速報(22時現在・サガテレビ調べ)【開票率】46.83%●現職・山口祥義氏(当選確実)83,467票●新人・吉田ゆかり氏68,809票",
-      "link": "https://www.fnn.jp/articles/-/1175335",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T22:00:00+09:00",
-      "published_jst": "2026/12/20 22:00 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/3/1200/img_e3281c2aeab50563c5c2c9688b05f29d24484.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1019,22 +1231,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-d73017b231",
-      "title": "釣りざおを取ろうとして海に転落 立ち入り禁止場所で釣りのフィリピン国籍の男性が搬送 命に別状なし 新潟・上越市",
-      "summary": "新潟県上越市夷浜で20日、消波ブロックで釣りをしていたフィリピン国籍の男性が海に転落し、病院に運ばれました。助けようと海に飛び込んだ知人も病院に運ばれましたが、2人とも命に別状はないということです。事故があったのは、上越市夷浜の「黒井第1突堤」付近の消波ブロックです。上越海上保安署",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170575",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T21:58:47+09:00",
-      "published_jst": "2026/12/20 21:58 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/c/2/1200xm/img_c2e07cec6772112793add4d5bb374763473854.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "nhk-e2d6de7aa0",
       "title": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
       "summary": "【NHK】福岡県議会の海外活動中に訪問先でゴルフなどを行っていた県議会議員2人に対する辞職勧告決議案が提出されることになりました。 福岡県議会の秋田章二議員と松尾統章議員は、2024年1月に海外活動の訪問先",
@@ -1051,22 +1247,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-06ca6fbcfe",
-      "title": "「急ブレーキかけたが衝突した」県道を横断中の高齢男性が軽乗用車にひかれる 病院搬送も意識不明の重体 鹿児島・霧島市",
-      "summary": "霧島市で20日夕方、県道を歩いて渡っていた高齢の男性が軽乗用車にはねられ意識不明の重体です。霧島警察署によりますと20日午後5時半ごろ、霧島市国分新町の県道60号で道路を歩いて渡っていた高齢の男性が走ってきた軽乗用車にはねられました。男性は頭を強く打ち病院に運ばれましたが意識不明の",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170578",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T21:56:52+09:00",
-      "published_jst": "2026/12/20 21:56 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/1/3/1200xm/img_134c15d56fe7497b3a7139888a0e3c16148940.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-d2e2b059a2",
       "title": "死亡陸尉 主催OBに違約金支払う",
       "summary": "陸上自衛隊の3等陸尉が私的「訓練」後に死亡した事件で、3尉が訓練について家族に口外したことを理由に、主催した陸自OBの会社役員阿部亮容疑者(35)側に100万円超の違約金を支払っていたことが20日",
@@ -1079,70 +1259,6 @@
       "published_at": "2026-12-20T21:53:58+09:00",
       "published_jst": "2026/12/20 21:53 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/69716c19a5ce08f3f6ed25a1ae6666984742c91eb921ac816a16e9359d9f6644.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-3df8ace4ae",
-      "title": "山形市の住宅街で火災 住民に逃げ遅れがいる可能性 現在消火活動中",
-      "summary": "20日夜、山形市肴町で住宅が燃える火事がありました。消防によりますと午後8時15分ごろ、付近の人から「家が燃えています」と通報がありました。現場は山形市立第七小学校の近くだということです。警察によりますと、燃えているのは一般住宅1棟ですが、火の勢いが強く周囲に延焼している可能性もあ",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170573",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T21:47:10+09:00",
-      "published_jst": "2026/12/20 21:47 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/5/4/1200xm/img_54c8fbb568987f48d8561df3d7dd084d590417.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-b33c48e16b",
-      "title": "包丁突き刺し逃走のベトナム人技能実習生(24)を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認",
-      "summary": "20日未明、神戸市中央区の飲食店でベトナム人の客が包丁で刺され、容疑者が逃走していた事件で、警察は24歳のベトナム人技能実習生を殺人未遂の疑いで逮捕しました。殺人未遂の疑いで逮捕されたのは、神戸市長田区に住む自称ベトナム人技能実習生のグエン・チュン・ハウ容疑者(24)です。グエン容疑者は、20日午前2時すぎ、阪急・神戸三宮駅近くのベトナム料理店でベトナム人の20代の男性客を包丁で刺して殺害しようとした疑いが持たれています。警察によると…",
-      "link": "https://www.fnn.jp/articles/-/1175333",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-20T21:46:00+09:00",
-      "published_jst": "2026/12/20 21:46 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/2/5/1200/img_25884f2ebb5dacfb70bed9e772ad758760525.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-7e33fa9307",
-      "title": "佐賀県知事選挙・開票速報(21時45分現在)",
-      "summary": "佐賀県知事選挙 開票速報(21時45分現在・サガテレビ調べ)●現職・山口祥義氏(当選確実)71,957票●新人・吉田ゆかり氏60,570票",
-      "link": "https://www.fnn.jp/articles/-/1175334",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-20T21:45:00+09:00",
-      "published_jst": "2026/12/20 21:45 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/3/1200/img_e3281c2aeab50563c5c2c9688b05f29d24484.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-dab192bcc0",
-      "title": "【 今後の雪 】東京23区は多い所で5センチ・多摩西部で15センチの降雪予想 21日朝の通勤・通学は路面凍結に注意 中央道などで通行止め【25日までの雪と雨のシミュレーション・20日午後9時20分更新】",
-      "summary": "週明けの21日(月)朝にかけて、低気圧の影響で関東の平地でも大雪となる所がある見込みです。関東甲信では20日夜遅くまで、大雪や路面凍結による交通障害に警戒してください。東京は21日朝まで雪か雨 都心は最低1°C、最高6°C気象庁によりますと、20日午後9時の積雪の深さは、長野県の菅平で",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3170552",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T21:43:15+09:00",
-      "published_jst": "2026/12/20 21:43 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/0/3/1200xm/img_039a0e74550b18745e4d149d34d039bb558410.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1243,22 +1359,6 @@
       "is_hot": false
     },
     {
-      "id": "nhk-315ef5cdd4",
-      "title": "アメフト「甲子園ボウル」 立命館大が22年ぶり2度目の3連覇",
-      "summary": "【NHK】アメリカンフットボールの全日本大学選手権の決勝、「甲子園ボウル」は、立命館大が関西学院大に17対10で勝って、3年連続、11回目の優勝を果たしました。 ことしの甲子園ボウルは、3連覇を目指す立命館",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94697",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-20T20:45:00+09:00",
-      "published_jst": "2026/12/20 20:45 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94697/20261220de94697_E0000294186_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-279f3a5bc1",
       "title": "キラキラネームで破局 当事者本音",
       "summary": "「名前は親が最初にくれた大切な宝物」。そう語る本名「寺内はっぴぃ」さんですが、5年つき合った恋人の両親からは、名前を理由に結婚を反対された経験もあります。それでも自分の軸を曲げなかった彼ですが、将来",
@@ -1271,38 +1371,6 @@
       "published_at": "2026-12-20T20:39:49+09:00",
       "published_jst": "2026/12/20 20:39 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/33ca3c1198ad63536d949bf9c3172978c76fb190933d0cee54717f46b2b28508.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-1906b08942",
-      "title": "神戸 震災モニュメントに新たに9人の名前",
-      "summary": "【NHK】阪神・淡路大震災の犠牲者や復興に携わった人などの名前が記されている神戸市のモニュメントに、新たに9人の名前が刻まれました。 神戸市中央区の東遊園地にある「慰霊と復興のモニュメント」には、阪神・淡路",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94723",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T20:37:00+09:00",
-      "published_jst": "2026/12/20 20:37 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94723/20261220de94723_E0000294254_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-9c7b16b571",
-      "title": "蓮池透さん死去 薫さんの兄 拉致被害者家族会の元事務局長",
-      "summary": "【NHK】北朝鮮による拉致被害者の蓮池薫さんの兄で、拉致被害者の家族会の事務局長を務めた蓮池透さんが、今月亡くなりました。20日、地元の新潟県柏崎市で通夜が営まれました。 蓮池透さんは、北朝鮮に拉致されて",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94638",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T20:26:46+09:00",
-      "published_jst": "2026/12/20 20:26 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94638/20261220de94638_E0000293555_1_l.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1339,22 +1407,6 @@
       "is_hot": false
     },
     {
-      "id": "nhk-85f03b2e3c",
-      "title": "全国高校駅伝 女子 長野東が3連覇 大会新記録で【全結果】",
-      "summary": "【NHK】京都で行われた「全国高校駅伝」の女子は、長野東が大会記録を30秒近く更新する1時間5分57秒のタイムで3年連続4回目の優勝を果たしました。1997年の埼玉栄以来、女子では史上2校目の3連覇です。 記",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94481",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-20T20:04:00+09:00",
-      "published_jst": "2026/12/20 20:04 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94481/20261220de94481_E0000293449_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "asahi-dbf6a0c900",
       "title": "小田急小田原線が新宿―経堂間で一時運転見合わせ 人身事故の影響で",
       "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
@@ -1368,70 +1420,6 @@
       "published_jst": "2026/12/20 20:00 JST",
       "thumbnail": "/images/fallbacks/shakai.svg",
       "has_real_thumbnail": false,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-7dfea3f795",
-      "title": "【動画】Pickup NEWS(12月20日)",
-      "summary": "【NHK】これまでに入っているニュースを、まとめて1分の動画でお伝えします。 (データ放送では動画をご覧いただけません)",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94336",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T19:55:33+09:00",
-      "published_jst": "2026/12/20 19:55 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94336/20261219de94336_E0000294060_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-3baf172c5a",
-      "title": "千葉 成田 台風被災の養魚場が一部再開 養殖事業は再開できず",
-      "summary": "【NHK】ことし9月の台風25号による大雨から、21日で3か月になります。千葉県の印旛沼の堤防が決壊し、育てていたニシキゴイなどおよそ10万匹が流された成田市の養魚場では20日、こいなどの販売や釣り堀など一部の",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94663",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T19:51:52+09:00",
-      "published_jst": "2026/12/20 19:51 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94663/20261220de94663_E0000293821_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "asahi-b4dda297c7",
-      "title": "自分の夢にうそはつけない 大リーグ挑戦の伊藤大海投手 決意と涙と",
-      "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
-      "link": "http://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html",
-      "source": "朝日新聞デジタル",
-      "source_id": "asahi",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-20T19:46:39+09:00",
-      "published_jst": "2026/12/20 19:46 JST",
-      "thumbnail": "/images/fallbacks/sports.svg",
-      "has_real_thumbnail": false,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-601c445462",
-      "title": "埼玉 越谷レイクタウン駅前 歩道に車突っ込み3人はね1人大けが",
-      "summary": "【NHK】20日昼前、埼玉県越谷市の越谷レイクタウン駅前の交差点で、対向車線の車を避けようとした乗用車が歩道に突っ込み、男女3人がはねられ、1人が大けが、2人がけがをしました。警察は詳しい事故の状況を調べていま",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94539",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-20T19:46:24+09:00",
-      "published_jst": "2026/12/20 19:46 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94539/20261220de94539_E0000293439_1_l.jpg",
-      "has_real_thumbnail": true,
       "is_hot": false
     },
     {
@@ -1512,6 +1500,22 @@
       "published_jst": "2026/12/20 19:15 JST",
       "thumbnail": "/images/fallbacks/shakai.svg",
       "has_real_thumbnail": false,
+      "is_hot": false
+    },
+    {
+      "id": "yahoo-28865cbf5c",
+      "title": "住所報道巡り毎日新聞が声明 解説",
+      "summary": "毎日新聞は12月18日、先月に起きたJR馬喰町駅の突き落とし事件で被害者の住所を「丁目」まで掲載して強い批判を浴び、何の発表もなく修正した件について声明を発表しました。 声明では「修正時の説明、徹底",
+      "link": "https://news.yahoo.co.jp/pickup/6606965",
+      "source": "Yahoo!ニュース",
+      "source_id": "yahoo",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-20T18:40:40+09:00",
+      "published_jst": "2026/12/20 18:40 JST",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/shinoharashuji/02791541/title-1797742962699.jpeg?exp=10800",
+      "has_real_thumbnail": true,
       "is_hot": false
     }
   ]
