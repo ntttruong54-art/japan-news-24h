@@ -1,30 +1,30 @@
 {
   "site": "Japan News 24h",
   "timezone": "Asia/Tokyo (JST, UTC+9)",
-  "last_updated": "2026-12-27T00:27:52+09:00",
-  "last_updated_jst": "2026/12/27 00:27 (JST)",
-  "last_updated_hhmm": "00:27",
+  "last_updated": "2026-12-27T04:51:54+09:00",
+  "last_updated_jst": "2026/12/27 04:51 (JST)",
+  "last_updated_hhmm": "04:51",
   "total": 90,
   "hot_count": 18,
-  "real_thumbnail_count": 82,
+  "real_thumbnail_count": 83,
   "categories": [
     {
       "id": "seiji",
       "vi": "Chính trị",
       "jp": "政治",
-      "count": 5
+      "count": 4
     },
     {
       "id": "shakai",
       "vi": "Xã hội",
       "jp": "社会",
-      "count": 36
+      "count": 38
     },
     {
       "id": "keizai",
       "vi": "Kinh tế",
       "jp": "経済",
-      "count": 5
+      "count": 7
     },
     {
       "id": "kokusai",
@@ -42,35 +42,35 @@
       "id": "sports",
       "vi": "Thể thao",
       "jp": "スポーツ",
-      "count": 14
+      "count": 13
     },
     {
       "id": "culture",
       "vi": "Văn hóa",
       "jp": "暮らし・文化",
-      "count": 24
+      "count": 22
     }
   ],
   "sources": [
+    {
+      "name": "FNNプライムオンライン",
+      "count": 22
+    },
     {
       "name": "Yahoo!ニュース",
       "count": 22
     },
     {
-      "name": "FNNプライムオンライン",
-      "count": 22
+      "name": "TBS NEWS DIG",
+      "count": 19
     },
     {
       "name": "NHKニュース",
       "count": 18
     },
     {
-      "name": "TBS NEWS DIG",
-      "count": 18
-    },
-    {
       "name": "朝日新聞デジタル",
-      "count": 8
+      "count": 7
     },
     {
       "name": "東洋経済オンライン",
@@ -78,6 +78,246 @@
     }
   ],
   "articles": [
+    {
+      "id": "tbs-1867291986",
+      "title": "カナダ中銀、金融政策決定会合は毎回「ライブ」に-マックレム総裁",
+      "summary": "(ブルームバーグ):カナダ銀行(中央銀行)のマックレム総裁は、不安定な経済環境下でインフレを抑制するため、金融政策当局者は迅速に対応できるよう備えておく必要があるとの考えを示した。カナダ紙グローブ・アンド・メールが報じた。マックレム氏は同紙とのインタビューで「つまり、金融政策決定会",
+      "link": "https://newsdig.tbs.co.jp/articles/withbloomberg/3186731",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-27T04:30:48+09:00",
+      "published_jst": "2026/12/27 04:30 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/c/6/1200xm/img_c6ce12260bffbd7e42d04de27804fb09498791.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-03b87d77a0",
+      "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+      "summary": "【NHK】26日夜遅く、福島県いわき市で住宅1棟が全焼する火事があり、焼け跡から2人が遺体で見つかりました。火事のあと、この家に住む70代の兄弟と連絡が取れなくなっていて、警察が遺体の身元の確認を進めています",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T04:26:36+09:00",
+      "published_jst": "2026/12/27 04:26 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98357/20261227de98357_E0000317781_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-1801fc0896",
+      "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
+      "summary": "【NHK】レスリングでロサンゼルスオリンピックの代表選考にもつながる全日本選手権は大会3日目、女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました。 ロサンゼルスオリンピ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "sports",
+      "category_vi": "Thể thao",
+      "category_jp": "スポーツ",
+      "published_at": "2026-12-27T03:28:00+09:00",
+      "published_jst": "2026/12/27 03:28 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98281/20261226de98281_E0000317773_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-cb179224f5",
+      "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+      "summary": "【NHK】26日の大雪の影響で、北海道の新千歳空港では、乗る予定の便が欠航になるなどした利用客が、空港内で一夜を過ごしています。 26日、JR北海道は除雪作業などのため、札幌と新千歳空港を結ぶ「快速エアポー",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T02:30:09+09:00",
+      "published_jst": "2026/12/27 02:30 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98348/20261227de98348_E0000317759_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-5a2700f0b0",
+      "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航",
+      "summary": "日本海側を中心とする大雪で、交通にも影響が出ています。【空の便】日本航空によりますと、26日は、北海道や山陰地方を発着する便を中心に、羽田や伊丹便を含めあわせて109便が欠航となりました。27日も天候によっては欠航が出る可能性があるということです。また、全日空も95便で欠航となった",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3186719",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-27T02:29:13+09:00",
+      "published_jst": "2026/12/27 02:29 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/5/1200xm/img_65da11023bbfcce746cb5d1efeac498d334383.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-6600232341",
+      "title": "札幌市内は吹雪や大雪に きのう(26日)新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航 JRは特急など約500本運休 札幌駅には人があふれる",
+      "summary": "札幌市内は吹雪や大雪となりました。記者「札幌市内の道を歩いていますが、このように完全に埋もれていまして、歩道がない状態になっています」道路上で動けなくなるトラックもありました。その雪の影響で、きのう、空の便は新千歳空港発着で80便以上、札幌丘珠空港発着は全便が欠航しました。また、J",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3186729",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-27T02:20:02+09:00",
+      "published_jst": "2026/12/27 02:20 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/b/7/1200xm/img_b7a3b405933b95b48310b9c2e33761c8247652.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-c86250fd62",
+      "title": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
+      "summary": "【NHK】積雪による立往生のメカニズムに詳しい専門家は、車などで踏み固められた圧雪路面は厚さわずか数センチでも、くぼみがあれば車がスタックするおそれがあると指摘しています。その上で、今後、大雪が見込まれる地域で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T02:17:32+09:00",
+      "published_jst": "2026/12/27 02:17 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98299/20261226de98299_E0000317747_1_l.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-16466cb92f",
+      "title": "山陰は平野部でも雪が降り各地で積雪 明け方にかけて警報級の大雪に警戒 強い寒気、各地で「真冬の寒さ」に",
+      "summary": "強い寒気が流れ込み、各地で「真冬の寒さ」となっています。日本海側などを中心に、これから明け方にかけても大雪となる可能性があり、警戒を呼び掛けています。JPCZと呼ばれる帯状の活発な雪雲がかかった山陰地方。平野部でも雪が降り、各地で積雪となりました。記者「鳥取駅です。先ほどから大粒の",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3186728",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-27T02:05:01+09:00",
+      "published_jst": "2026/12/27 02:05 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/a/5/1200xm/img_a51859214f057fbd0d6eab8d8829578c391379.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "tbs-7a418c0967",
+      "title": "仏ルノー、アルピーヌのEV「A390」2200台を緊急リコール-発火の恐れ",
+      "summary": "(ブルームバーグ):フランスの自動車メーカー、ルノーは傘下のスポーツカーブランド「アルピーヌ」の電気自動車(EV)について、発火の恐れがあるとして対象車両の所有者数千人に直ちに運転を中止するよう緊急の警告を出した。ルノーの広報担当者が26日明らかにしたところによると、緊急リコール(",
+      "link": "https://newsdig.tbs.co.jp/articles/withbloomberg/3186727",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "keizai",
+      "category_vi": "Kinh tế",
+      "category_jp": "経済",
+      "published_at": "2026-12-27T02:00:48+09:00",
+      "published_jst": "2026/12/27 02:00 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/b/1200xm/img_6b2288c3e7317391245e21093b8a52b7878925.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "fnn-84f051cefc",
+      "title": "ドンキ“不正ポイント”で商品詐取か 高級ウイスキーなど購入 中国人逮捕",
+      "summary": "ディスカウントストア「ドン・キホーテ」で不正に入手したポイントを使って、商品をだまし取った疑いで中国籍の男女9人が逮捕されました。周峻宇容疑者(32)ら9人は2026年10月、東京都内の複数の「ドン・キホーテ」の店舗で不正に入手した電子マネー「majica」のポイントを使って、高級ウイスキーやゲーム機など330万円相当の商品をだまし取った疑いなどがもたれています。周容疑者らは、ポイントが当たるくじのシステムに不正な指示を送り、複数のアカ…",
+      "link": "https://www.fnn.jp/articles/-/1179569",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "kokusai",
+      "category_vi": "Quốc tế",
+      "category_jp": "国際",
+      "published_at": "2026-12-27T01:14:00+09:00",
+      "published_jst": "2026/12/27 01:14 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/e/9/1200/img_e9f5977f4c3a968298f3faa7cabf7a86483350.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "fnn-ba2b9fbe45",
+      "title": "【独自】特別防衛監察アンケート内容判明 “私的訓練”後に陸自隊員 死亡",
+      "summary": "「私的訓練」と称する集まりに参加した陸上自衛隊員が暴行を受け、その後、死亡した事件を受け、防衛省が特別防衛監察の一環として実施している自衛隊員向けアンケートの内容が分かりました。関係者によりますと、全ての防衛省の職員や自衛隊員を対象にしたアンケートについて、陸上自衛隊では12月23日から始まっていて、1月29日まで行われます。その他の自衛隊や防衛省職員、防衛大学校などに対しては、1月以降開始される予定です。アンケートは「公務外の活動に参…",
+      "link": "https://www.fnn.jp/articles/-/1179568",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "seiji",
+      "category_vi": "Chính trị",
+      "category_jp": "政治",
+      "published_at": "2026-12-27T01:11:00+09:00",
+      "published_jst": "2026/12/27 01:11 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/0/c/1200/img_0c75521a1215629cf287273c2afb62d3851205.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-6ece64fadd",
+      "title": "【交通情報】山陽道下り線岩国IC~玖珂IC一時通行止め 車両3台が絡む事故(26日午後11時51分解除)",
+      "summary": "山口県警高速道路交通警察隊によりますと、26日午後8時ごろ、山陽道下り線岩国IC~玖珂IC間で車3台が絡む事故があり、通行止めとなりましたが、午後11時51分に解除されました。【通行止め区間】山陽道下り線岩国IC~玖珂IC(26日午後8時10分~午後11時51分)けが人はいるという",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3186701",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T01:10:42+09:00",
+      "published_jst": "2026/12/27 01:10 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/7/e/1200xm/img_7ec8fda11df0c9f77e47875e1eb585af253544.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "fnn-bec28347c1",
+      "title": "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+      "summary": "車両の脱線事故により、一部区間で運転を見合わせていた京成電鉄・押上線は、全線で運転を再開させました。この事故は12月23日、京成押上線の普通列車が押上駅から京成曳舟駅の間で脱線し、乗客5人が重軽傷を負ったものです。事故により京成押上線は運転を見合わせ、脱線した3両目と4両目の車両を切断し、搬出する作業などを行っていました。線路の復旧が終わり安全が確認されたということで、京成押上線は26日午後3時、3日ぶりに全線で運転が再開されました。頃…",
+      "link": "https://www.fnn.jp/articles/-/1179567",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T01:08:00+09:00",
+      "published_jst": "2026/12/27 01:08 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/f/f/1200/img_ff0c7e7b0fe3c2dffe9f8f84320c829a722280.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "fnn-7b7f0d38d9",
+      "title": "今シーズン最強寒気 日本海側で大雪 北海道で交通障害も",
+      "summary": "今シーズン最強の寒気の影響で日本海側では大雪となっていて、交通機関にも影響が出ています。冬型の強い気圧配置の影響で、この冬一番の寒気が列島に流れ込み、西日本や東日本の各地で真冬の寒さとなっています。日本海側では広い範囲で雪が強まっていて、27日午前0時現在、近畿地方の一部に大雪警報が発表されています。27日にかけて山沿いを中心に平地でも大雪となるおそれがあるほか、普段雪の少ない太平洋側でも大雪となる所がある見込みです。27日夕方までに予…",
+      "link": "https://www.fnn.jp/articles/-/1179566",
+      "source": "FNNプライムオンライン",
+      "source_id": "fnn",
+      "category": "culture",
+      "category_vi": "Văn hóa",
+      "category_jp": "暮らし・文化",
+      "published_at": "2026-12-27T00:58:00+09:00",
+      "published_jst": "2026/12/27 00:58 JST",
+      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5a1c2f24d7f8e9173f1bef2bb8233e3c457402.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
+    {
+      "id": "tbs-9d20547412",
+      "title": "【道路情報】積雪・路面凍結で国道328号の入来峠など4路線5区間でチェーンなど必要 屋久島では町道が通行止め 鹿児島(26日午後11時現在)",
+      "summary": "【道路情報】積雪・路面凍結で国道328号の入来峠など4路線5区間でチェーンなど必要 屋久島では町道が通行止め(26日午後11時現在)鹿児島県内では、積雪や路面の凍結の影響で、26日夜から鹿児島市と薩摩川内市を結ぶ国道328号の入来峠付近などで、タイヤチェーンなどの滑り止めが必要とな",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3186724",
+      "source": "TBS NEWS DIG",
+      "source_id": "tbs",
+      "category": "shakai",
+      "category_vi": "Xã hội",
+      "category_jp": "社会",
+      "published_at": "2026-12-27T00:48:25+09:00",
+      "published_jst": "2026/12/27 00:48 JST",
+      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/6/1200xm/img_463c3f512ce514e8db0596684faaa63f67094.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": false
+    },
     {
       "id": "nhk-0de8f5699d",
       "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
@@ -92,7 +332,7 @@
       "published_jst": "2026/12/27 00:26 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000317728_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-fa7a679f1e",
@@ -108,7 +348,7 @@
       "published_jst": "2026/12/27 00:17 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/8/1200xm/img_48ea1b720b496ed89860ccc3ddab9cf1451353.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "nhk-36181ce133",
@@ -124,7 +364,7 @@
       "published_jst": "2026/12/26 23:59 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98310/20261226de98310_E0000317739_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-ff8d74551a",
@@ -140,7 +380,7 @@
       "published_jst": "2026/12/26 23:54 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/2c82db4b704f46fad5e46a5e53455a7d4b14be296f0f7199126a08ea5edb2bf5.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-4e651322e9",
@@ -156,39 +396,7 @@
       "published_jst": "2026/12/26 23:49 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/a/d/1200xm/img_ad94c01dcc43d298837495bd3055437c642623.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
-      "id": "nhk-8f68d364b6",
-      "title": "大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」",
-      "summary": "【NHK】積雪による立往生のメカニズムに詳しい専門家は、車などで踏み固められた圧雪路面は厚さわずか数センチでもくぼみがあれば車がスタックするおそれがあると指摘しています。その上で、今後、大雪が見込まれる地域では",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-26T23:48:29+09:00",
-      "published_jst": "2026/12/26 23:48 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98299/20261226de98299_E0000317674_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
-      "id": "nhk-1801fc0896",
-      "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
-      "summary": "【NHK】レスリングでロサンゼルスオリンピックの代表選考にもつながる全日本選手権は大会3日目、女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました。 ロサンゼルスオリンピ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-26T23:40:01+09:00",
-      "published_jst": "2026/12/26 23:40 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98281/20261226de98281_E0000317683_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-b2399887c5",
@@ -220,7 +428,7 @@
       "published_jst": "2026/12/26 23:37 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/4/4/1200xm/img_44fe35deb3465bddc4435d9020e11d5f669570.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-4bb777126f",
@@ -236,7 +444,7 @@
       "published_jst": "2026/12/26 23:30 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/f/1/1200xm/img_f16286588a5dae18765ef0215545a4f1168408.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "tbs-a4f34e1287",
@@ -252,7 +460,7 @@
       "published_jst": "2026/12/26 23:28 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/a/1200xm/img_6a9167b008b735b4408572be0595a6c4367589.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-def3635f0f",
@@ -284,7 +492,7 @@
       "published_jst": "2026/12/26 23:22 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98176/20261226de98176_E0000317625_1_l.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "fnn-5c249d6595",
@@ -300,7 +508,7 @@
       "published_jst": "2026/12/26 23:17 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/a/1/1200/img_a198e8e6ac9dc4ac704b4c884adfd34f294686.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "yahoo-f94e1138f0",
@@ -335,22 +543,6 @@
       "is_hot": true
     },
     {
-      "id": "tbs-5a2700f0b0",
-      "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航",
-      "summary": "日本海側を中心とする大雪で、交通にも影響が出ています。【空の便】日本航空によりますと、きょう(26日)は、北海道や山陰地方を発着する便を中心に、羽田や伊丹便を含めあわせて109便が欠航となりました。あす(27日)も天候によっては欠航が出る可能性があるということです。また、全日空も9",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186719",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T22:51:26+09:00",
-      "published_jst": "2026/12/26 22:51 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/9/5/1200xm/img_959f5974b4f724eea74ad9d57830beef249054.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": true
-    },
-    {
       "id": "yahoo-070eb7526c",
       "title": "M!LK佐野涙 5大ドームツアー決定",
       "summary": "5人組アイドルグループ「M!LK」が26日、大阪城ホールで全国アリーナツアーの大阪公演を行い、来年10月から2028年にかけて5大ドームツアーを実施することを発表した",
@@ -364,7 +556,7 @@
       "published_jst": "2026/12/26 22:48 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/be0d791e773c08d4c5e18c5304880757ad0457613ed4385925c11a7c470c0a14.jpg",
       "has_real_thumbnail": true,
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "nhk-3c48c34941",
@@ -463,22 +655,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-d7ddd6921b",
-      "title": "「ブラックアイスバーン」で9台玉突き事故 福井・中部縦貫道",
-      "summary": "降雪が強まり交通障害に警戒が呼びかけられていた福井県で12月26日の夜、9台が絡む玉突き事故が起きました。事故現場は当時路面が凍結して見えにくくなる「ブラックアイスバーン」の状態だったということです。路面凍結で見えにくくなる「ブラックアイスバーン」事故があったのは福井県永平寺町の中",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186698",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T21:50:27+09:00",
-      "published_jst": "2026/12/26 21:50 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/6/f/1200xm/img_6fb5c590eb3ca6aeb3736aab673a37e7308720.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "asahi-195cfa10c8",
       "title": "ふたのある側溝で発見の3歳児が死亡 新潟で雪遊び中に行方不明",
       "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
@@ -540,23 +716,7 @@
       "published_jst": "2026/12/26 21:32 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/f7dfe73bc83db091b81dbac95d419c17c01c312b775cdb98d551bb7931a6dda3.jpg",
       "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-130984cf5b",
-      "title": "【交通情報】山陽道下り線岩国IC~玖珂IC通行止め 車両3台が絡む事故(午後8時50分現在)",
-      "summary": "山口県警高速道路交通警察隊によりますと、26日午後8時ごろ、山陽道下り線岩国IC~玖珂IC間で車3台が絡む事故があり、通行止めとなっています。【通行止め区間】山陽道下り線岩国IC~玖珂IC(26日午後8時10分~)けが人はいるということですが、命に別状はないということです。警察で、",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186701",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-26T21:29:58+09:00",
-      "published_jst": "2026/12/26 21:29 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/7/e/1200xm/img_7ec8fda11df0c9f77e47875e1eb585af253544.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
+      "is_hot": true
     },
     {
       "id": "tbs-dc5319592d",
@@ -572,7 +732,7 @@
       "published_jst": "2026/12/26 21:23 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/c/a/1200xm/img_caebc0bd84e2555e8f53e10020edbd9d2001561.jpg",
       "has_real_thumbnail": true,
-      "is_hot": false
+      "is_hot": true
     },
     {
       "id": "tbs-2ad0ca1536",
@@ -587,22 +747,6 @@
       "published_at": "2026-12-26T21:23:11+09:00",
       "published_jst": "2026/12/26 21:23 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/7/b/1200xm/img_7ba31747a053871f91615f9dd686ba731902041.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-8f11e63dda",
-      "title": "馬毛島基地整備に前年度比1.9倍の2426億円 奄美大島に「警戒隊」配置へ 防衛予算案過去最大13.4兆円 鹿児島",
-      "summary": "政府は25日、来年度の予算案を閣議決定し、防衛費は過去最大のおよそ13兆4000億円となりました。このうち、鹿児島県関連では、自衛隊基地整備が進む馬毛島への部隊の配置や、奄美大島への移動式警戒管制レーダーの常時配備などが盛り込まれています。基地建設が進む馬毛島(鹿児島県西之表市)■",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186707",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-26T21:17:44+09:00",
-      "published_jst": "2026/12/26 21:17 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/2/5/1200xm/img_2578f83a6dec3790c1fb80bba404f91e82611.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -652,7 +796,7 @@
       "published_jst": "2026/12/26 21:07 JST",
       "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/7/b/1200xm/img_7b4507a04d5a073397dee8a69bb2c154198042.jpg",
       "has_real_thumbnail": true,
-      "is_hot": false
+      "is_hot": true
     },
     {
       "id": "nhk-7dad3e8687",
@@ -703,22 +847,6 @@
       "is_hot": false
     },
     {
-      "id": "tbs-5a435f869a",
-      "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会",
-      "summary": "ロシア当局に拘束されている北海道新聞の記者の解放を求める集会が都内で開かれ、ジャーナリストらが「拘束が長期化するなか問題意識を共有する輪を広げたい」と訴えました。今井記者の元上司 黒田理さん「よりによってなんで彼が、あれほどロシアが好きだった彼がこんな目に遭わなければいけないのかと",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186695",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "kokusai",
-      "category_vi": "Quốc tế",
-      "category_jp": "国際",
-      "published_at": "2026-12-26T20:50:38+09:00",
-      "published_jst": "2026/12/26 20:50 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/0/1200xm/img_e0a5931651a5335ae4ed3b822508a85a601021.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "asahi-b846ab899d",
       "title": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報",
       "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
@@ -763,22 +891,6 @@
       "published_at": "2026-12-26T20:41:45+09:00",
       "published_jst": "2026/12/26 20:41 JST",
       "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98257/20261226de98257_E0000147912_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "tbs-42895dbe0e",
-      "title": "島田麻央、冒頭のジャンプで転倒も暫定トップに立つ SP首位・中井亜美との9.26点差を跳ね返し大逆転での初優勝なるか【全日本フィギュア】",
-      "summary": "女子シングルのフリースケーティング(FS)が行われ、島田麻央(18、木下グループ)が140.56点をマークし、合計212.48点で暫定トップに立った。島田は、冒頭の3回転半でまさかの転倒。続く4回転トウループも着地で手をついてしまう。その後の3回転の連続ジャンプを成功させると、演技",
-      "link": "https://newsdig.tbs.co.jp/articles/-/3186699",
-      "source": "TBS NEWS DIG",
-      "source_id": "tbs",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-26T20:39:20+09:00",
-      "published_jst": "2026/12/26 20:39 JST",
-      "thumbnail": "https://newsdig.ismcdn.jp/mwimgs/e/e/1200xm/img_ee880380253be3df448ed5c618ce6734377483.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1039,22 +1151,6 @@
       "is_hot": false
     },
     {
-      "id": "nhk-02da5155cc",
-      "title": "競馬 武豊騎手 JRA G1全制覇に挑むも3着 ホープフルステークス",
-      "summary": "【NHK】競馬のG1レース「ホープフルステークス」は、5番人気のスタースポットが優勝し、武豊騎手が騎乗したオンユアマークスは3着でした。 武騎手は、JRA=日本中央競馬会が実施する平地のすべてのG1レース制覇に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98234",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "sports",
-      "category_vi": "Thể thao",
-      "category_jp": "スポーツ",
-      "published_at": "2026-12-26T19:00:00+09:00",
-      "published_jst": "2026/12/26 19:00 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98234/20261226de98234_E0000317231_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "fnn-a86954e262",
       "title": "レジオネラ菌「基準値の200倍」検出で男性が一時重篤化...基準超過でも49回営業継続 人気温浴施設の管理実態は?前市長が対応に批判",
       "summary": "新潟県三条市の人気温浴施設『いい湯らてい』で2026年9月、施設を利用した男性がレジオネラ菌を発症し、重篤な状態に陥った。その後の調査で検出されたのは基準値の200倍のレジオネラ菌。さらに2020年4月以降、レジオネラ菌が基準超過状態だったにもかかわらず営業を続けた例が49件に上ることも明らかに。ずさんな管理体制が浮き彫りとなった。一方で、2020年10月まで三条市長を務めていた国定勇人衆院議員は現市政の対応を批判している。新潟県三条市…",
@@ -1116,7 +1212,7 @@
       "published_jst": "2026/12/26 19:00 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/5/6/1200/img_5634afb4d9a100b7ce5779bdf13ad67c29317.jpg",
       "has_real_thumbnail": true,
-      "is_hot": false
+      "is_hot": true
     },
     {
       "id": "fnn-664899eec2",
@@ -1147,6 +1243,22 @@
       "published_at": "2026-12-26T19:00:00+09:00",
       "published_jst": "2026/12/26 19:00 JST",
       "thumbnail": "https://fnn.ismcdn.jp/mwimgs/3/9/1200/img_395b38b610800b13b394097afed3051c25797.jpg",
+      "has_real_thumbnail": true,
+      "is_hot": true
+    },
+    {
+      "id": "nhk-02da5155cc",
+      "title": "競馬 武豊騎手 JRA G1全制覇に挑むも3着 ホープフルステークス",
+      "summary": "【NHK】競馬のG1レース「ホープフルステークス」は、5番人気のスタースポットが優勝し、武豊騎手が騎乗したオンユアマークスは3着でした。 武騎手は、JRA=日本中央競馬会が実施する平地のすべてのG1レース制覇に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98234",
+      "source": "NHKニュース",
+      "source_id": "nhk",
+      "category": "sports",
+      "category_vi": "Thể thao",
+      "category_jp": "スポーツ",
+      "published_at": "2026-12-26T19:00:00+09:00",
+      "published_jst": "2026/12/26 19:00 JST",
+      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98234/20261226de98234_E0000317231_1_l.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1263,22 +1375,6 @@
       "is_hot": false
     },
     {
-      "id": "fnn-c6f3416835",
-      "title": "夜に楽しむ「映えイチゴ狩り」 ひんやり冷たく甘さ際立つ 20年ぶり新品種開発 従来種より糖度高く11月から収穫可能に",
-      "summary": "イチゴが本格的なシーズンを迎えていますが、いま新しいイチゴ狩りの楽しみ方が広がっているんです。さらに群馬県では新たな品種も誕生しています。大好物だというイチゴに、笑顔の子ども。周りにはイルミネーションがきらめいています。千葉・香取市の「THE FARM 星空いちご園」では、12月12日から“夜のイチゴ狩り”が始まりました。「紅ほっぺ」や「かおり野」など、旬のイチゴが60分間食べ放題です。このイチゴ狩り、夜ならではのおいしさも。THE F…",
-      "link": "https://www.fnn.jp/articles/-/1179521",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T18:40:00+09:00",
-      "published_jst": "2026/12/26 18:40 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/b/1/1200/img_b1295b42cb59559747b14b622e2d87fb811032.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
       "id": "yahoo-be39f49006",
       "title": "スクイーズ人気 なぜ大人も夢中",
       "summary": "「連勤で疲れた時、風呂に入る前にまずボキボキバキバキと握りつぶす」――。そう話すのは、原宿にあるスクイーズ専門店の店員です。握ると「ごりごり」と音がする、その名も「骨折音スクイーズ」。かつては、かわ",
@@ -1291,54 +1387,6 @@
       "published_at": "2026-12-26T18:38:41+09:00",
       "published_jst": "2026/12/26 18:38 JST",
       "thumbnail": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/4ad07dcdd44ba524b6da3b1ab3b6b2dee46d2450685ffdc04618b5ea5046d716.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-e66a45ed9d",
-      "title": "伊勢海老やマグロなどがお値打ちに...三重県紀北町で『年末きいながしま港市』新鮮な魚介類が通常の2~3割ほど安く",
-      "summary": "三重県紀北町で26日、新鮮な魚介類などがお得に買える「年末きいながしま港市」が行われ、多くの人で賑わいました。 会場には大きな伊勢海老やマグロ、アワビといった新鮮な魚介類が並び、通常の2割から3割ほど安く買えるほか、買ったものをその場で焼いて食べる七輪コーナーもあり、訪れた人は新鮮なサザエやエビなどをおいしそうに食べていました。「年末きいながしま港市」は12月30日まで開かれます",
-      "link": "https://www.fnn.jp/articles/-/1179528",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T18:35:22+09:00",
-      "published_jst": "2026/12/26 18:35 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/b/6/1200/img_b62e8b4b2178cc41fb70983f8e4ecb26271524.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-b111e47a5d",
-      "title": "今季最強寒気で日本海側は大雪警戒 鳥取で「短時間大雪に関する情報」 高速道路など通行止めも 帰省など移動に注意",
-      "summary": "今シーズン最強寒気の影響で各地で雪が降っています。日本海側ではこの先も大雪に警戒が必要です。冬型の気圧配置の影響でこの冬一番の強い寒気が流れ込み、各地で真冬の寒さになっています。北海道に暴風雪警報、近畿や中国地方に大雪警報が発表され、鳥取・大山町大山では6時間に40cmの雪が降り、短時間大雪に関する情報が発表されました。北海道・札幌でも65cmの積雪を観測しました。60cmを超えるのは12月としては10年ぶりです。27日夕方までに予想さ…",
-      "link": "https://www.fnn.jp/articles/-/1179468",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T18:35:00+09:00",
-      "published_jst": "2026/12/26 18:35 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/2/9/1200/img_2911cbf62c66231fbb1d3b36f7f076be436563.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "fnn-5a760b64f3",
-      "title": "東海道新幹線のピーク見込みは下り29日 上り3日...最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
-      "summary": "最大9連休となる正月休みが26日始まり、名古屋駅では帰省ラッシュが始まっています。 正月休み初日の26日、JR名古屋駅の新幹線ホームでは、故郷や観光地へ向かう旅行者や家族連れなどで朝から混雑していました。 JR東海によりますと、年末年始の下りのピークは12月29日、上りのピークは1月3日の見込みだということです。 一方、中部国際空港も年末年始を海外で過ごそうとする家族連れなどで混雑しています。出国のピークは12月30日、帰国のピークは1…",
-      "link": "https://www.fnn.jp/articles/-/1179526",
-      "source": "FNNプライムオンライン",
-      "source_id": "fnn",
-      "category": "culture",
-      "category_vi": "Văn hóa",
-      "category_jp": "暮らし・文化",
-      "published_at": "2026-12-26T18:32:36+09:00",
-      "published_jst": "2026/12/26 18:32 JST",
-      "thumbnail": "https://fnn.ismcdn.jp/mwimgs/3/7/1200/img_3719e936a2afbb9200321dc7d3c5dc5d29194.jpg",
       "has_real_thumbnail": true,
       "is_hot": false
     },
@@ -1468,54 +1516,6 @@
       "published_jst": "2026/12/26 18:01 JST",
       "thumbnail": "/images/fallbacks/shakai.svg",
       "has_real_thumbnail": false,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-0f42930e11",
-      "title": "シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント",
-      "summary": "【NHK】70年前の12月26日、旧ソ連などに抑留され、酷寒の地で強制労働を強いられたシベリア抑留の最後の引き揚げ船が帰還しました。 都内では、抑留体験者や遺族が参加してシベリア抑留の実態解明など今も残る課題に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-26T17:58:00+09:00",
-      "published_jst": "2026/12/26 17:58 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98196/20261226de98196_E0000317046_1_l.jpg",
-      "has_real_thumbnail": true,
-      "is_hot": false
-    },
-    {
-      "id": "asahi-895ca1ea82",
-      "title": "能登半島地震の広域避難者の会が初発足 「ちょっこし、来てみんけ」",
-      "summary": "朝日新聞デジタルによる最新ニュースです。記事の詳細は元記事リンクから全文をご覧いただけます。",
-      "link": "http://www.asahi.com/articles/ASVDV2JSZVDVPTIL008M.html",
-      "source": "朝日新聞デジタル",
-      "source_id": "asahi",
-      "category": "shakai",
-      "category_vi": "Xã hội",
-      "category_jp": "社会",
-      "published_at": "2026-12-26T17:45:00+09:00",
-      "published_jst": "2026/12/26 17:45 JST",
-      "thumbnail": "/images/fallbacks/shakai.svg",
-      "has_real_thumbnail": false,
-      "is_hot": false
-    },
-    {
-      "id": "nhk-29af0b61b1",
-      "title": "議会の質疑もAIが? 政治の場でも活用 人間しかできないことは",
-      "summary": "【NHK】社会のさまざまな場所でAIの活用が進んだ2026年。 その動きは、政治の世界にも及び、存在感が増しています。 人と人のやりとりから合意を探っていく政治の場面でどう使われているのか? そして、今後",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93043",
-      "source": "NHKニュース",
-      "source_id": "nhk",
-      "category": "seiji",
-      "category_vi": "Chính trị",
-      "category_jp": "政治",
-      "published_at": "2026-12-26T17:40:09+09:00",
-      "published_jst": "2026/12/26 17:40 JST",
-      "thumbnail": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93043/20261217de93043_E0000313377_1_l.jpg",
-      "has_real_thumbnail": true,
       "is_hot": false
     }
   ]
